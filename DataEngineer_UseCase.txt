@@ -1,0 +1,36 @@
+As mentioned during the first call, we have prepared a small assignment and would kindly ask you to work on this ahead of the next interview. Also, it would be great if you could send us your solution/ideas 1-2 days before the interview, so that we can review it.
+
+
+The goal of this assignment is not to develop a perfect solution, but to get a better understanding of your skills and experience in the Data and Software Engineering field as well as see how you approach certain questions and challenges.
+
+
+If you have any questions regarding the assignment, please don't hesitate to get in touch with us at any time.
+ 
+
+General:
+
+You can use any programming language for this assignment (our recommendation is Python)
+The solution should be flexible and scalable as well as ensure a good code quality (we want to bring this into production as a next step)
+We don't expect you to spin up any costly machines in the cloud or elsewhere to process Gigabytes or Terabytes of data!
+Unless stated otherwise, you can use any tool from one of the major cloud providers or any other system that you like
+ 
+
+Assignment:
+
+Ingestion:
+Load one of the datasets from below onto your laptop or any other system (e.g. HDFS, Database, etc.). Keep it simple, only load as much data as you can process with your system of choice (e.g. load a week or month worth of data).
+Download a weather dataset for the same timeframe as the above dataset, so that you can later join the two datasets
+Preparation/Data Cleansing:
+How can we ensure quality of the data? What checks could be implemented? Implement a simple method to ensure the date/timestamp is in the right format throughout the datasets.
+Processing:
+Join the two datasets, so that we know the weather for each entry in the main dataset.
+Analysis & Visualization:
+Run a small analysis of your choice on the data and visualize the results (e.g. table, chart, map, etc.).Here are some ideas for the analysis part:
+Impact of weather on the ridership of taxis, bikes, etc.
+How many customers per day, hour or weekday?
+…
+Possible Datasets:
+
+New York City Bike Share: https://www.citibikenyc.com/system-data (Stream + History)
+New York City Taxi Trips: https://www1.nyc.gov/site/tlc/about/tlc-trip-record-data.page (History)
+Feel free to pick another interesting dataset if you like
